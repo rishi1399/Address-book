@@ -1,0 +1,22 @@
+plugins {
+    id 'application'
+    id 'java'
+}
+
+group = 'edu.txstate.addressbook'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+}
+
+application {
+   
+    mainClass = 'edu.txstate.addressbook.Main'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
